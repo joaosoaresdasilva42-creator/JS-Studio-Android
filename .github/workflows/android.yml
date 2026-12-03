@@ -18,7 +18,7 @@ jobs:
         uses: android-actions/setup-android@v4
         with:
           cmdline-tools-version: '12266719'
-          accept-android-sdk-licenses: 'yes'
+          accept-android-sdk-licenses: 'true'
       - name: Verificar SDK Manager
         run: sdkmanager --version
       - name: Instalar Android SDK 35
